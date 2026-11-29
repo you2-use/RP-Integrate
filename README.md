@@ -2,11 +2,11 @@
 
 Marinara Engine에서 같은 캐릭터 구성의 RP방을 원하는 순서로 합쳐 새 RP방을 만드는 확장입니다. 원본 RP방을 유지하면서 메시지와 대체 답변을 가져오고, Chat Summary·AI 모델과 토큰 정보·생성한 삽화를 선택해 함께 가져올 수 있습니다.
 
-- 공개 버전: **v1.3.0**
-- 작업 기준: **Marinara Engine v2.5.0**
+- 공개 버전: **v1.3.1**
+- 작업 기준: **Marinara Engine v2.5.3**
 - 설치 방식: GitHub 확장 관리자 또는 ZIP 직접 설치
 
-[v1.3.0 ZIP 다운로드](https://github.com/you2-use/RP-Integrate/releases/download/v1.3.0/RP-Integrate.personal-extension.zip) · [릴리스 안내](https://github.com/you2-use/RP-Integrate/releases/tag/v1.3.0)
+[v1.3.1 ZIP 다운로드](https://github.com/you2-use/RP-Integrate/releases/download/v1.3.1/RP-Integrate.personal-extension.zip) · [릴리스 안내](https://github.com/you2-use/RP-Integrate/releases/tag/v1.3.1)
 
 ## 주요 기능
 
@@ -37,16 +37,16 @@ GitHub 확장 관리자가 설치되어 있고 켜져 있어야 합니다.
    ```
 
 3. 설치할 패키지에서 **manifest.json**을 선택하고 **내용 확인**을 누릅니다.
-4. 이름이 **RP방 합치기**, 버전이 **1.3.0**인지 확인하고 **설치**를 누릅니다.
+4. 이름이 **RP방 합치기**, 버전이 **1.3.1**인지 확인하고 **설치**를 누릅니다.
 5. **검토 후 켜기**를 누르고 코드와 **전체 페이지 접근** 권한을 검토한 뒤 Marinara의 확인창에서 실행을 승인합니다.
 
 공개 저장소이므로 GitHub 로그인이나 토큰이 필요하지 않습니다. 관리자에서는 릴리스 ZIP 대신 저장소의 `manifest.json`을 선택하세요.
 
 ## 설치 방법 2: ZIP 다운로드 후 직접 설치
 
-1. [RP-Integrate.personal-extension.zip 다운로드](https://github.com/you2-use/RP-Integrate/releases/download/v1.3.0/RP-Integrate.personal-extension.zip)를 눌러 파일을 받습니다. **ZIP은 미리 풀지 않습니다.**
+1. [RP-Integrate.personal-extension.zip 다운로드](https://github.com/you2-use/RP-Integrate/releases/download/v1.3.1/RP-Integrate.personal-extension.zip)를 눌러 파일을 받습니다. **ZIP은 미리 풀지 않습니다.**
 2. **설정 → 애드온 → 외부 확장 → 확장 파일 가져오기**를 누릅니다. 영어 화면에서는 **Import Extension File**입니다.
-3. 받은 ZIP을 선택하고 **RP방 합치기 / 1.3.0**을 확인한 뒤 가져오기를 완료합니다.
+3. 받은 ZIP을 선택하고 **RP방 합치기 / 1.3.1**을 확인한 뒤 가져오기를 완료합니다.
 4. **검토 및 실행 / Review and run**에서 코드와 전체 페이지 접근 권한을 확인하고 실행을 승인합니다.
 
 GitHub 확장 관리자가 기본 가져오기 버튼을 숨겼다면 관리자의 **확장 추가 → 파일에서**로 ZIP을 선택하세요. 같은 확장을 중복으로 켜지 마세요.
@@ -91,7 +91,7 @@ GitHub 확장 관리자가 기본 가져오기 버튼을 숨겼다면 관리자�
 - 본문만 가져오기는 없어진 메시지를 복구하거나 요약 범위를 추측하지 않습니다.
 - 병합 중 만드는 JSONL 데이터가 250 MiB를 초과하면 중단합니다. 브라우저 메모리나 서버 제한에 따라 더 작은 작업도 실패할 수 있습니다.
 - 삽화 무결성 검증에는 Web Crypto를 지원하는 브라우저와 로컬 주소 또는 HTTPS 연결이 필요합니다.
-- Marinara Engine v2.5.0에서 작업한 확장입니다. 다른 버전에서 화면·API 구조가 바뀌면 호환성 수정이 필요할 수 있습니다.
+- Marinara Engine v2.5.3 기준으로 검증한 확장입니다. 이전 버전(`aria-pressed` 탭 구조)과의 호환성도 유지합니다. 다른 버전에서 화면·API 구조가 바뀌면 호환성 수정이 필요할 수 있습니다.
 
 ## 권한과 데이터 처리
 
@@ -105,7 +105,13 @@ GitHub 확장 관리자가 기본 가져오기 버튼을 숨겼다면 관리자�
 
 GitHub 확장 관리자로 설치했다면 해당 항목의 **업데이트 확인**에서 새 코드를 확인하고 **업데이트 설치**를 누릅니다. ZIP으로 설치했다면 새 ZIP을 받아 같은 가져오기 화면에서 기존 **RP방 합치기** 항목을 업데이트합니다. GitHub 업데이트를 사용하려면 관리자에서 이 저장소를 연결하세요.
 
-업데이트는 꺼진 상태로 저장됩니다. **Save Disabled Update**도 같은 의미입니다. 새 코드와 권한을 검토하고 다시 실행을 승인한 뒤 페이지를 새로고침하세요. 기존 설정과 저장 데이터는 유지됩니다. 버전이나 README만 바뀐 경우에는 관리자가 코드 업데이트로 표시하지 않을 수 있습니다.
+업데이트는 꺼진 상태로 저장됩니다. **Save Disabled Update**도 같은 의미입니다. 새 코드와 권한을 검토하고 다시 실행을 승인한 뒤 페이지를 새로고침하세요. 기존 설정과 저장 데이터는 유지됩니다.
+
+**v1.3.1**
+
+- Marinara Engine v2.5.3의 `aria-selected` 탭 구조를 지원하도록 RP방 탭 감지와 속성 감시를 수정했습니다. 이전 버전의 `aria-pressed` 탭 구조도 함께 지원합니다.
+- 400ms 주기 사이드바 폴링(`setInterval`)을 제거하고, 사이드바·RP 탭·다중 선택 작업 표시줄에만 반응하는 범위 한정 감시 구조로 최적화했습니다.
+- 다중 선택이 꺼진 상태의 클릭·채팅 목록 갱신·제목 입력·순서 드래그에서 불필요한 DOM 탐색과 재계산을 줄였습니다.
 
 ## 문제 해결
 
@@ -132,8 +138,7 @@ RP-Integrate/
 ├─ phase3.js
 ├─ extension.css
 ├─ preview.css
-├─ README.md
-└─ CHANGELOG.md
+└─ README.md
 ```
 
 실행에 필요한 파일이 포함되어 있어 npm 설치나 TypeScript 컴파일이 필요하지 않습니다.
